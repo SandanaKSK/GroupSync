@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GroupSync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Welcome to GroupSync!</h1>
+    <p>Create and manage group sign-up lists easily.</p>
+    <button onclick="createList()">Create a New List</button>
+    <div id="listForm" style="display: none;">
+
+    <h2>Create Your Sign-Up List</h2>
+
+    <label>List Name:</label>
+    <input type="text" id="listName" placeholder="Enter list name">
+
+    <br><br>
+
+    <label>Description:</label>
+    <input type="text" id="listDescription" placeholder="Enter description">
+
+    <br><br>
+
+    <label>Maximum Participants:</label>
+    <input type="number" id="maxParticipants" placeholder="Enter limit">
+
+    <br><br>
+
+    <button onclick="saveList()">Create List</button>
+
+</div>
+<div id="createdList"></div>
+    <script src="script.js"></script>
+
+</body>
+</html>
