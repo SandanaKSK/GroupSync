@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GroupSync – Shared Sign-Up Lists
 
 ## About the Project
@@ -41,3 +42,7 @@ The following features are planned for future development:
 
 ## Project Repository
 https://github.com/SandanaKSK/GroupSync 
+=======
+# GroupSync
+Real-time collaborative sign-up list application.
+>>>>>>> eae131f16d294cafe3cf6506ff25aed8a1e9ddbc
